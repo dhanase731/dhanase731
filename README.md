@@ -152,21 +152,17 @@ A travel booking platform where users discover premium holiday packages, customi
 ---
 
 ## Currently Learning
-
+-DSA(java)
 - System Design
-- Spring Boot
-- Docker
 - AWS
-- Microservices
-- CI/CD
 
 ---
 
 ## Connect
 
-Portfolio → YOUR_PORTFOLIO
+Portfolio → https://portfolio-pied-eight-jhaawhvt07.vercel.app/
 
-LinkedIn → YOUR_LINKEDIN
+LinkedIn → https://www.linkedin.com/in/dhanaseelan-manikandan-600914327/
 
 Email → dhanaseelan707@gmail.com
 
