@@ -1,97 +1,229 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dhanaseelan%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20|%20AppSec%20%26%20Web%20Security%20|%20Secure%20Developer%20|%20AI%20Enthusiast&descSize=16&descAlignY=51"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,50:06B6D4,100:3B82F6&text=Dhanaseelan%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Software%20Engineer%20|%20Java%20Developer%20|%20System%20Design%20Learner&descAlignY=56&descSize=18"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Dhanaseelan+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;AppSec+and+Web+Security+%F0%9F%94%92;Secure+Developer+%F0%9F%A7%A9;AI+Enthusiast+%F0%9F%A4%96" alt="Typing SVG" />
+# Hi 👋 I'm Dhanaseelan
+
+### MERN Stack Software Engineer
+
+Building scalable web applications with modern technologies.
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=React+Developer;Node.js+Developer;MERN+Stack+Engineer;Java+Developer;System+Design+Learner;Open+Source+Enthusiast" />
+
+<p>
+
+<a href="YOUR_PORTFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome"/>
+
 </a>
 
-<br/>
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
 
-<img src="https://komarev.com/ghpvc/?username=dhanaseelan707&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanaseelan-manikandan-600914327/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanaseelan707@gmail.com)
+<a href="mailto:dhanaseelan707@gmail.com">
 
-</div>
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
 
----
+</a>
 
-## 👨‍💻 About Me
+</p>
 
-- 🌱 **Currently working on:** Application Security & Secure Web Development  
-- 🚀 **Learning:** DevSecOps, Threat Modeling, and AI-driven backend systems  
-- 🧩 **Special Focus:** Full Stack + AppSec + AI  
-- 📫 **Reach me at:** [dhanaseelan707@gmail.com](mailto:dhanaseelan707@gmail.com)  
-- ⚡ **Motto:** Code. Break. Secure. Repeat.
-
----
-
-## ⚙️ Tech Stack
-
-<div align="center">
-
-### 💻 Programming Languages & Frontend
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48"/><br>JavaScript</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48"/><br>TypeScript</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48"/><br>Python</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48"/><br>C++</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48"/><br>React</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48"/><br>React Native</td>
-  </tr>
-</table>
-
-### ⚙️ Backend & Databases
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="48"/><br>Spring Boot</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48"/><br>Node.js</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48"/><br>Express.js</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48"/><br>MongoDB</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48"/><br>MySQL</td>
-  </tr>
-</table>
-
-### ☁️ DevOps & Cloud Tools
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48"/><br>Docker</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48"/><br>Git</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48"/><br>GitHub</td>
-  </tr>
-</table>
-
-### 🧰 Tools & IDEs
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48"/><br>VS Code</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="48"/><br>Android Studio</td>
-    <td align="center" width="96"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="48"/><br>Postman</td>
-  </tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=dhanaseelan707&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-## 📈 GitHub Stats
+# 💫 About Me
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dhanaseelan707&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=dhanaseelan707&theme=tokyonight&hide_border=true"/>
-</div>
+I'm a passionate **MERN Stack Software Engineer** focused on building scalable, high-performance web applications.
+
+I enjoy solving complex engineering problems using modern web technologies while continuously learning backend architecture, distributed systems, and cloud technologies.
+
+- 🚀 MERN Stack Developer
+- 🌱 Currently learning Java Spring Boot
+- 📚 Studying System Design
+- 💻 Solving DSA in Java
+- ☁️ Learning Docker & AWS
+- 🤝 Open to Software Engineering Internships
 
 ---
 
-## 🤝 Let's Connect
+# 🛠 Tech Stack
+
+## Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=javascript,typescript,java,cpp,c,python"/>
+
+</p>
+
+## Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css"/>
+
+</p>
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring"/>
+
+</p>
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql"/>
+
+</p>
+
+## DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,aws"/>
+
+</p>
+
+## Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🧭 Campus Find
+
+Smart campus navigation platform that helps students locate classrooms, faculty offices, departments, laboratories, and campus facilities using an interactive interface.
+
+**Tech**
+
+React • Firebase • Node.js • Express.js
+
+---
+
+## 🏋 Gym Management System
+
+Complete gym management platform for membership management, attendance tracking, trainer allocation, workout planning, and payment management.
+
+**Tech**
+
+React • Node.js • Express.js • MongoDB
+
+---
+
+## 🌍 DM Holidays
+
+Travel booking platform with package management, booking workflows, dashboards, and guide allocation.
+
+**Tech**
+
+React • Node.js • Express.js • MongoDB
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=dhanaseelan707&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="48%" src="https://streak-stats.demolab.com?user=dhanaseelan707&theme=github-dark&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhanaseelan707&theme=github-compact"/>
+
+</p>
+
+---
+
+# 🏆 Achievements
+
+🏅 Hacksagon National Finalist
+
+🏅 Creatathon Winner
+
+🏅 TechSprint Finalist
+
+🏅 InnovHack Finalist
+
+---
+
+# 💻 Coding Profiles
+
+- LeetCode — 100+ Problems
+- CodeChef — 250+ Problems
+- HackerRank — Python ⭐⭐⭐⭐
+- Java ⭐⭐
+- C++ ⭐⭐⭐
+- SQL ⭐
+
+---
+
+# 📈 Currently Learning
+
+✔ Advanced React
+
+✔ Spring Boot
+
+✔ Docker
+
+✔ AWS
+
+✔ Kubernetes
+
+✔ System Design
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+
+<a href="YOUR_PORTFOLIO">
+
+<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome"/>
+
+</a>
+
+<a href="YOUR_LINKEDIN">
+
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+
+</a>
+
+<a href="mailto:dhanaseelan707@gmail.com">
+
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
+
+</a>
+
+</p>
+
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/dhanaseelan-manikandan-600914327/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:dhanaseelan707@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-  <br/><br/>
-  ⭐ *Star my repositories if you find them helpful!* <br/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+### Thanks for visiting my GitHub 👋
+
+*"Code with purpose. Build with quality. Keep learning."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:4F46E5,100:06B6D4"/>
+
 </div>
