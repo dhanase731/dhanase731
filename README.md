@@ -1,171 +1,105 @@
-# Dhanaseelan M
+<div align="center">
 
-### MERN Stack Software Engineer
+  <h1>Dhanaseelan M</h1>
+  <p><strong>Engineering Student · MERN Stack Developer</strong></p>
+  <p>I enjoy turning real-world problems into useful, thoughtful applications.</p>
 
-Building scalable, responsive, and user-centric web applications with modern JavaScript technologies.
+  <a href="https://portfolio-pied-eight-jhaawhvt07.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-View%20my%20work-1e293b?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/dhanaseelan-manikandan-600914327/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dhanaseelan707@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 
-<p align="left">
-<a href="YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white"/></a>
-<a href="YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:dhanaseelan707@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+</div>
+
+<br />
+
+<h2>Projects I've built</h2>
+<p>Here are a few projects where I've put my ideas into practice.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Campus Find</h3>
+      <p>A place for students and staff to report and recover lost items on campus.</p>
+      <p><strong>Built with:</strong> React and Firebase</p>
+      <a href="https://github.com/dhanase731/campus-find">Explore the project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Gym Management System</h3>
+      <p>A practical way to manage members, trainers, attendance, and subscriptions.</p>
+      <p><strong>Built with:</strong> React, Node.js, Express, and MongoDB</p>
+      <a href="https://github.com/dhanase731/gym-management-system-frontend-">Frontend →</a>
+      &nbsp; · &nbsp;
+      <a href="https://github.com/dhanase731/Gym-management-System-Backend-">Backend →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>DM Holidays</h3>
+      <p>A travel platform for discovering holiday packages and managing bookings.</p>
+      <p><strong>Built with:</strong> React, Node.js, Express, and MongoDB</p>
+      <a href="https://github.com/dhanase731/DM-holidays">Explore the project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>More on GitHub</h3>
+      <p>Take a look at my other projects, experiments, and learning journeys.</p>
+      <a href="https://github.com/dhanase731?tab=repositories">View all repositories →</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<h2>Tools I work with</h2>
+<p>From building interfaces to designing APIs and working with databases.</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,java,python,cpp,c,react,nextjs,tailwind,html,css,nodejs,express,spring,mongodb,mysql,postgres,docker,git,github,postman,vercel&perline=11" alt="JavaScript, TypeScript, Java, Python, C++, C, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Spring, MongoDB, MySQL, PostgreSQL, Docker, Git, GitHub, Postman, and Vercel" />
 </p>
 
----
+<br />
 
-## About
+<h2>A little more about me</h2>
 
-I'm a Full Stack Developer specializing in the **MERN Stack** with a passion for building scalable, maintainable, and high-performance web applications.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Experience</h3>
+      <p>Full Stack Developer Intern at <strong>TutorTalkAI</strong>, working with React, REST APIs, Express, and MongoDB.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Always learning</h3>
+      <p>Currently exploring <strong>DSA in Java, system design, and AWS</strong>.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Hackathons</h3>
+      <p>Creatathon winner and finalist at Hacksagon, TechSprint, and InnovHack.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Problem solving</h3>
+      <p>Solved 100+ problems on LeetCode and 250+ on CodeChef.</p>
+    </td>
+  </tr>
+</table>
 
-I enjoy solving real-world problems through software engineering while continuously learning backend architecture, cloud technologies, and system design.
+<br />
 
-Currently focused on:
+<h2>GitHub activity</h2>
 
-- Building production-ready MERN applications
-- Backend Engineering
-- System Design
-- Java & Spring Boot
-- Docker and Cloud Deployment
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=dhanase731&theme=github-dark&hide_border=true" alt="Dhanaseelan's GitHub contribution streak" />
+</div>
 
----
+<br />
 
-## Tech Stack
-
-### Languages
-
-![JavaScript](https://skillicons.dev/icons?i=javascript)
-![TypeScript](https://skillicons.dev/icons?i=typescript)
-![Java](https://skillicons.dev/icons?i=java)
-![Python](https://skillicons.dev/icons?i=python)
-![C++](https://skillicons.dev/icons?i=cpp)
-![C](https://skillicons.dev/icons?i=c)
-
-### Frontend
-
-![React](https://skillicons.dev/icons?i=react)
-![Next](https://skillicons.dev/icons?i=nextjs)
-![Tailwind](https://skillicons.dev/icons?i=tailwind)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-
-### Backend
-
-![Node](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![Spring](https://skillicons.dev/icons?i=spring)
-
-### Database
-
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![Postgres](https://skillicons.dev/icons?i=postgres)
-
-### DevOps & Tools
-
-![Docker](https://skillicons.dev/icons?i=docker)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Postman](https://skillicons.dev/icons?i=postman)
-![VSCode](https://skillicons.dev/icons?i=vscode)
-![Vercel](https://skillicons.dev/icons?i=vercel)
-
----
-
-## Featured Projects
-
-### Campus Find
-
-Smart campus navigation platform that enables students and visitors to quickly locate classrooms, departments, laboratories, faculty offices, and campus facilities.
-
-**Stack**
-
-`React` `Firebase` `Node.js` `Express`
-
----
-
-### Gym Management System
-
-A comprehensive gym management platform for member registration, trainer allocation, attendance monitoring, workout planning, subscription management, and payment tracking.
-
-**Stack**
-
-`React` `Node.js` `Express` `MongoDB`
-
----
-
-### DM Holidays
-
-A travel booking platform where users discover premium holiday packages, customize bookings, and administrators manage packages, analytics, guides, and reservations.
-
-**Stack**
-
-`React` `Node.js` `Express` `MongoDB`
-
----
-
-## Experience
-
-### Full Stack Developer Intern • TutorTalkAI
-
-- Developed responsive React interfaces
-- Integrated REST APIs
-- Worked with MongoDB and Express
-- Collaborated using Git workflows
-- Participated in testing, debugging, and deployment
-
----
-
-## Achievements
-
-- National Level Hacksagon Finalist
-- Creatathon Winner
-- TechSprint Finalist
-- InnovHack Finalist
-
----
-
-## Competitive Programming
-
-| Platform | Achievement |
-|----------|-------------|
-| LeetCode | 100+ Problems Solved |
-| CodeChef | 250+ Problems Solved |
-| HackerRank | Python ⭐⭐⭐⭐ • C++ ⭐⭐⭐ • Java ⭐⭐ |
-
----
-
-## GitHub Analytics
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=dhanase731&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="48%" src="https://streak-stats.demolab.com?user=dhanase731&theme=github-dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhanase731&theme=github-compact"/>
-
-</p>
-
----
-
-## Currently Learning
--DSA(java)
-- System Design
-- AWS
-
----
-
-## Connect
-
-Portfolio → https://portfolio-pied-eight-jhaawhvt07.vercel.app/
-
-LinkedIn → https://www.linkedin.com/in/dhanaseelan-manikandan-600914327/
-
-Email → dhanaseelan707@gmail.com
-
----
-
-> _"Building software that is scalable, maintainable, and impactful."_
+<div align="center">
+  <p>Thanks for stopping by. Let's build something useful.</p>
+  <a href="mailto:dhanaseelan707@gmail.com">Get in touch →</a>
+</div>
